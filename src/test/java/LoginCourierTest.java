@@ -84,7 +84,7 @@ public class LoginCourierTest {
     }
 
     private void createCourier() {
-        Cuorier courier = new Cuorier(login, password, "Иван");
+        Courier courier = new Courier(login, password, "Иван");
 
         Response response = request()
                 .body(courier)
