@@ -1,15 +1,15 @@
-public class Cuorier{
+public class Courier {
     private String login;
     private String password;
     private String firstName;
 
-    public Cuorier(String loginNew, String passwordNew,String firstNameNew){
+    public Courier(String loginNew, String passwordNew, String firstNameNew){
         this.login=loginNew;
         this.password=passwordNew;
         this.firstName=firstNameNew;
     }
 
-    public Cuorier(){
+    public Courier(){
 
     }
 
